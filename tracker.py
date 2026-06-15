@@ -58,7 +58,7 @@ def add_expense():
     }
     expenses.append(expense)
     save_expenses(expenses)
-    print("✅ Expense added.")
+    print(f"✅ Expense added: {description} for ₱{amount:.2f} in {category}.")
 
 
 def list_expenses():

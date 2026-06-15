@@ -26,6 +26,11 @@ A simple Python command-line expense tracker to record spending and summarize to
 - `tracker.py` - CLI entrypoint
 - `.venv/` - isolated Python environment (not tracked)
 - `.gitignore` - ignore environment and cache files
+- `requirements.txt` - pinned package dependencies
+
+## Data persistence
+
+Expenses are saved to `expenses.csv` so recorded transactions survive when the program is closed and reopened.
 
 ## 🗄️ Data Model
 
